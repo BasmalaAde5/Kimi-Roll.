@@ -285,7 +285,7 @@ footer p {
   color: #999;
 }
 .menu-section{
-    padding-left: 180px;
+  padding: 80px 8%;
 }
 .section-title h2{
     margin-bottom: 50px;
@@ -298,9 +298,10 @@ footer p {
     gap: 20px;
 }
 .menu-card img{
-    width: 120px;
-    height: 120px;
-    object-fit: cover;
+    width:100%;
+    max-width:220px;
+    height:220px;
+    object-fit:cover;
     border-radius: 12px;
     flex-shrink: 0;
 }
@@ -979,7 +980,29 @@ h2{
 .about-cta h2{
     font-size: 2rem;
 }
+.menu-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
 
+.menu-info{
+    width: 100%;
+    align-items: center;
+}
+
+.bottom-row{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.item-options{
+    justify-content: center;
+    flex-wrap: wrap;
+}
 .menu-card{
     flex-direction: column;
     align-items: center;
